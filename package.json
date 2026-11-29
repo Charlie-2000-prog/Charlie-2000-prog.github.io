@@ -1,0 +1,12 @@
+{
+  "name": "charlie-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Junior Charlie Maposa — healthcare technology, data science and responsible AI portfolio",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
