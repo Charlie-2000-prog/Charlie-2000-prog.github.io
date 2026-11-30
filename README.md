@@ -8,7 +8,7 @@ A fast, accessible portfolio presenting healthcare data science, machine learnin
 
 ## What this site communicates
 
-- MS Health Care Technology (STEM) at Clark University, expected December 2026, GPA 3.8 / 4.0
+- MS Health Care Technology (STEM) at Clark University, expected December 2026
 - BSc Applied Biology & Biochemistry foundation, with laboratory and molecular biology experience
 - A working capstone prototype, NeuroStroke AI, with a live demo, case study, demo video and source code
 - Hands-on Python, pandas, SQL, PyTorch and NLP work applied to healthcare problems
