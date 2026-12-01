@@ -19,7 +19,7 @@ A fast, accessible portfolio presenting healthcare data science, machine learnin
 
 | Project | Focus | Demo |
 |---|---|---|
-| NeuroStroke AI | Explainable stroke-triage prototype: in-browser segmentation, radiomics, transparent scoring, reports, case prioritization | [Live](https://claude.ai/artifact/Gj88AxARVvSM9SFMN5Hh1K) · [Video](https://youtu.be/zH7e-lXzVHw) · [Case study](https://claude.ai/artifact/MYgeZS4mr8YCGtokmbzSWD) · [Code](https://github.com/Charlie-2000-prog/Neurostroke-AI-app) |
+| NeuroStroke AI | Explainable stroke-triage prototype: in-browser segmentation, radiomics, transparent scoring, reports, case prioritization | [Live](https://charlie-2000-prog.github.io/neurostroke/) · [Video](https://youtu.be/zH7e-lXzVHw) · [Case study](https://claude.ai/artifact/MYgeZS4mr8YCGtokmbzSWD) · [Code](https://github.com/Charlie-2000-prog/Neurostroke-AI-app) |
 | Pneumonia prediction | CNN chest X-ray classification on the RSNA dataset (PyTorch) | Academic exercise |
 | Coronary heart disease prediction | Supervised ML on 462 observations, class-imbalance analysis (scikit-learn) | Academic exercise |
 | Clinical notes & social determinants | Text preprocessing and frequency analysis (NLTK) | Academic exercise |
@@ -79,6 +79,7 @@ Checked on 29 November 2026: all 7 tests passed, and the page rendered without e
 │   └── portfolio-mobile.png
 ├── tests/portfolio.test.js
 ├── heart-failure-sql.ipynb
+├── neurostroke/index.html  # NeuroStroke AI live demo
 ├── index.html              # forwards to portfolio-charlie.html
 ├── portfolio-charlie.html  # the portfolio page
 ├── script.js
